@@ -1,8 +1,8 @@
 @echo off
 
-set TOKEN=YOUR_GITHUB_TOKEN
-set OWNER=YOUR_USERNAME
-set REPO=YOUR_REPO
+set TOKEN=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
+set OWNER=SamaAshrafAhmed
+set REPO=api_test
 set BASE=main
 
 echo Starting PR generation...
