@@ -18,9 +18,9 @@ git checkout -b feature-%%i
 set /A commits=%random% %% 5 + 1
 
 for /L %%c in (1,1,%commits%) do (
-echo change %%c for PR %%i >> file%%i.txt
-git add .
-git commit -m "commit %%c for PR %%i"
+  echo change %%c for PR %%i >> file%%i.txt
+  git add .
+  git commit -m "commit %%c for PR %%i"
 )
 
 git push origin feature-%%i
