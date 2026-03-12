@@ -1,6 +1,6 @@
 @echo off
 
-set TOKEN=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
+set TOKEN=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
 set OWNER=SamaAshrafAhmed
 set REPO=api_test
 set BASE=main
