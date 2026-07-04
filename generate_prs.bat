@@ -24,6 +24,7 @@ git commit -m "commit %%c for PR %%i"
 )
 
 git push origin feature-%%i
+git push origin feature-%%i
 
 echo Creating PR via GitHub API...
 
